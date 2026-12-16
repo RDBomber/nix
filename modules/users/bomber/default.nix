@@ -10,6 +10,7 @@
       tetrio-desktop
       prismlauncher
       github-cli
+      btop
     ];
   };
 

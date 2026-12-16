@@ -9,7 +9,6 @@
 
   environment.systemPackages = with pkgs; [
   protonplus # manage proton installations non-declaratively
-  steamtinkerlaunch
   steam-run
   faugus-launcher # not necessarily steam related, used to manage games similar to bottles.
   ];

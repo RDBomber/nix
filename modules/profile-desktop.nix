@@ -5,6 +5,7 @@
     ./core/default-packages.nix
     ./core/locale.nix
     ./core/misc.nix
+    ./core/tack.nix
     ./core/networking.nix
     ./core/zram.nix
 
@@ -12,6 +13,7 @@
     ./hardware/audio.nix
 
     ./programs/default.nix
+    ./programs/anki.nix
     ./programs/steam.nix
     ./programs/nvim.nix
     ./programs/nh.nix

@@ -37,7 +37,7 @@
     papirus-icon-theme
     nwg-look
     adw-gtk3
-
+    mpv
 
     #TODO - move packages to user packages or declarative format if possible
     zed-editor
