@@ -1,6 +1,7 @@
 {
   "$declared": {
     "hyprland": "github:hyprwm/Hyprland",
+    "hyprqt6engine": "github:hyprwm/hyprqt6engine",
     "kimochi": "github:hamstu/kimochi",
     "luciole": "github:noctalia-dev/luciole",
     "nixpkgs": "github:NixOS/nixpkgs/nixos-unstable",
@@ -15,6 +16,15 @@
     "rev": "67d56b3587535fb5b83f1c72a9c5652b314954bf",
     "narHash": "sha256-RrRrzTmJosrZvZkTzmwww+YCD/XIBwDBli2ZIInxVVM=",
     "lastModified": 1797439612,
+    "public": true
+  },
+  "hyprqt6engine": {
+    "type": "github",
+    "owner": "hyprwm",
+    "repo": "hyprqt6engine",
+    "rev": "f7725d0cf5b4c8046cd4765fd768e534fbf8c122",
+    "narHash": "sha256-A/WlSqgRxIN89fwS/faOQarCW11Hv7hmoQV9hu15I2Y=",
+    "lastModified": 1794327961,
     "public": true
   },
   "kimochi": {
