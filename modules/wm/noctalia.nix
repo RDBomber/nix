@@ -4,11 +4,9 @@
     inputs.luciole.nixosModules.default
   ];
 
-  
 
-  environment.sessionVariables = {
-    QT_QPA_PLATFORMTHEME = "gtk3";
-  };
+
+
 
   programs.noctalia = {
     enable = true;
