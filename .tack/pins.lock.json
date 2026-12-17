@@ -1,20 +1,10 @@
 {
   "$declared": {
-    "Hyprland": "github:hyprwm/Hyprland",
     "luciole": "github:noctalia-dev/luciole",
     "nixpkgs": "github:NixOS/nixpkgs/nixos-unstable",
     "noctalia": "github:noctalia-dev/noctalia",
     "noctalia-greeter": "github:noctalia-dev/noctalia-greeter",
     "nvf": "github:NotAShelf/nvf"
-  },
-  "Hyprland": {
-    "type": "github",
-    "owner": "hyprwm",
-    "repo": "Hyprland",
-    "rev": "67d56b3587535fb5b83f1c72a9c5652b314954bf",
-    "narHash": "sha256-RrRrzTmJosrZvZkTzmwww+YCD/XIBwDBli2ZIInxVVM=",
-    "lastModified": 1797439612,
-    "public": true
   },
   "luciole": {
     "type": "github",

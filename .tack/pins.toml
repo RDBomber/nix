@@ -77,6 +77,3 @@ url = "github:NotAShelf/nvf"
 
 [inputs.nvf.follows]
 nixpkgs = "nixpkgs"
-
-[inputs.Hyprland]
-url = "github:hyprwm/Hyprland"

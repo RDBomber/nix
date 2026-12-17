@@ -21,8 +21,6 @@
     ./services/default.nix
 
     ./wm/fonts.nix
-    ./wm/env.nix
-    ./wm/hyprland.nix
     ./wm/niri.nix
     ./wm/noctalia.nix
     ./wm/xdg-portals.nix
