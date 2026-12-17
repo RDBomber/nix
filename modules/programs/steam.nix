@@ -5,7 +5,7 @@
     remotePlay.openFirewall = true;  # Open ports in the firewall for Steam Remote Play
     protontricks.enable = true;
   };
-
+  programs.gamescope.enable = true;
 
   environment.systemPackages = with pkgs; [
   protonplus # manage proton installations non-declaratively
