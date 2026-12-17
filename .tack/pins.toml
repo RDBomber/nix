@@ -80,3 +80,6 @@ nixpkgs = "nixpkgs"
 
 [inputs.hyprland]
 url = "github:hyprwm/Hyprland"
+
+[inputs.kimochi]
+url = "github:hamstu/kimochi"
