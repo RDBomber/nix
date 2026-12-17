@@ -1,5 +1,6 @@
 {
   "$declared": {
+    "hjem": "github:feel-co/hjem",
     "hyprland": "github:hyprwm/Hyprland",
     "hyprqt6engine": "github:hyprwm/hyprqt6engine",
     "kimochi": "github:hamstu/kimochi",
@@ -8,6 +9,15 @@
     "noctalia": "github:noctalia-dev/noctalia",
     "noctalia-greeter": "github:noctalia-dev/noctalia-greeter",
     "nvf": "github:NotAShelf/nvf"
+  },
+  "hjem": {
+    "type": "github",
+    "owner": "feel-co",
+    "repo": "hjem",
+    "rev": "c16b1c02a27e93e6102c2b4814c521bc5127c652",
+    "narHash": "sha256-Np6rVRWsKrhy4C3B97fC1Ru7dQ7I7QHRWbiB+uVxj60=",
+    "lastModified": 1797214812,
+    "public": true
   },
   "hyprland": {
     "type": "github",

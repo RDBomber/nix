@@ -86,3 +86,6 @@ url = "github:hamstu/kimochi"
 
 [inputs.hyprqt6engine]
 url = "github:hyprwm/hyprqt6engine"
+
+[inputs.hjem]
+url = "github:feel-co/hjem"
