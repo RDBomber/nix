@@ -1,0 +1,54 @@
+{
+  "$declared": {
+    "luciole": "github:noctalia-dev/luciole",
+    "nixpkgs": "github:NixOS/nixpkgs/nixos-unstable",
+    "noctalia": "github:noctalia-dev/noctalia",
+    "noctalia-greeter": "github:noctalia-dev/noctalia-greeter",
+    "nvf": "github:NotAShelf/nvf"
+  },
+  "luciole": {
+    "type": "github",
+    "owner": "noctalia-dev",
+    "repo": "luciole",
+    "rev": "284f6d1dfcbaad1f9a6a44ac4f2f0e4b1c6d99ea",
+    "narHash": "sha256-TfKjkZi1GoWGFcLOz9zyTIHilzwN0/C0A1QafXt2mTw=",
+    "lastModified": 1797438370,
+    "public": true
+  },
+  "nixpkgs": {
+    "type": "github",
+    "owner": "NixOS",
+    "repo": "nixpkgs",
+    "rev": "0e38b80e89954d74990f056730ca713b6d95cdd6",
+    "narHash": "sha256-9v7b6pvlx1WyNgmmyRbquy/NZUev21epOQBK3x6jFUM=",
+    "lastModified": 1797333387,
+    "public": true
+  },
+  "noctalia": {
+    "type": "github",
+    "owner": "noctalia-dev",
+    "repo": "noctalia",
+    "rev": "eb5fdb2fbfef43e19ff10a534484e714e583844b",
+    "narHash": "sha256-WxQqawv1izGMi0lyIfLq/+siSynPmP8s6yaB5VqXN44=",
+    "lastModified": 1797479851,
+    "public": true
+  },
+  "noctalia-greeter": {
+    "type": "github",
+    "owner": "noctalia-dev",
+    "repo": "noctalia-greeter",
+    "rev": "6d716f5026b3144a5e2feeaa246008e8e10dcaa1",
+    "narHash": "sha256-5G18AdXEy27KcxxyF/WT4gqIaA3rk/4GdJ7NozaliTw=",
+    "lastModified": 1797361563,
+    "public": true
+  },
+  "nvf": {
+    "type": "github",
+    "owner": "NotAShelf",
+    "repo": "nvf",
+    "rev": "d9a575fc2465ee278242cc1a426a9bddb46cd66c",
+    "narHash": "sha256-3Dmidua2s9TIK3s3KPqgClEgpk2yxJX/3nDbtM+xq3o=",
+    "lastModified": 1797273963,
+    "public": true
+  }
+}
