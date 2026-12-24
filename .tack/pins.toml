@@ -89,3 +89,6 @@ url = "github:hyprwm/hyprqt6engine"
 
 [inputs.hjem]
 url = "github:feel-co/hjem"
+
+[inputs.helium]
+url = "github:amaanq/helium-flake"
