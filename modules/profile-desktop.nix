@@ -14,6 +14,7 @@
 
     ./programs/default.nix
     ./programs/anki.nix
+    ./programs/helium.nix
     ./programs/mining.nix
     ./programs/steam.nix
     ./programs/nvim.nix
