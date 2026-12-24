@@ -15,26 +15,26 @@
 let
   pname = "anki-rwkv-bin";
   # Update hashes for both Linux and Darwin!
-  version = "26.11b1+fsrs7.build.126";
+  version = "26.11b1+fsrs7.build.127";
 
   sources = {
     linux-aarch64 = fetchurl {
       url = "https://github.com/JSchoreels/anki/releases/download/${version}/anki-${version}-linux-aarch64.tar.zst";
-      hash = "sha256:9beeaca5f326f9fccea53a435f085c66bc21bbe8d350867880fca163a7d15c53";
+      hash = "sha256:d5b90aac3c7343719e50776874bee8e1a409302a87dcf81f618774a17801ff75";
     };
     linux-x86_64 = fetchurl {
       url = "https://github.com/JSchoreels/anki/releases/download/${version}/anki-${version}-linux-x86_64.tar.zst";
-      hash = "sha256:2b8c212bd7150d259e6bfaefaffeba3ef6e9c6c88b5ff229d31d5475821dc40f";
+      hash = "sha256:50a5a40eadba3eff1b5be433b524561b3ccba10f5280b8e222685bff828b1f51";
     };
 
-    # For some reason anki distributes completely separate dmg-files for the aarch64 version and the x86_64 version
+
     darwin-x86_64 = fetchurl {
       url = "https://github.com/JSchoreels/anki/releases/download/${version}/anki-${version}-mac-intel.dmg";
-      hash = "sha256:cbd802cfea8229d168fd2eed23526a322de70643488f0df7e87527269587d865";
+      hash = "sha256:4feec6f4663acccf840098d9c63a7b21604bd6097d9108c4705fb7149214e056";
     };
     darwin-aarch64 = fetchurl {
       url = "https://github.com/JSchoreels/anki/releases/download/${version}/anki-${version}-mac-apple.dmg";
-      hash = "sha256:d8475058c16ee2a1975b858650881cf6acdfcacc0169f268d76e5b71bbf3455e";
+      hash = "sha256:1e8300aef1e02a2941f68ce13af8b2743acf779e8061cd8398011f67e2b620d2";
     };
   };
 

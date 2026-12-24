@@ -11,5 +11,10 @@
   protonplus # manage proton installations non-declaratively
   steam-run
   faugus-launcher # not necessarily steam related, used to manage games similar to bottles.
+  # needed for tinkergame/steamtinkerlaunch
+  xdotool
+  xwininfo
+  jq
+  yad
   ];
 }
