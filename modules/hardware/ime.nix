@@ -17,6 +17,11 @@
     fcitx5.addons = with pkgs; [
       fcitx5-mozc-ut
       fcitz5-gtk
+      kdePackages.fcitx5-configtool
     ];
+    fcitx5.waylandFrontend = true;
   };
+
+
+
 }

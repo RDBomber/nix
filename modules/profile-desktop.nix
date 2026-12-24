@@ -11,6 +11,7 @@
 
     ./hardware/default.nix
     ./hardware/audio.nix
+    ./hardware/ime.nix
 
     ./programs/default.nix
     ./programs/anki.nix
