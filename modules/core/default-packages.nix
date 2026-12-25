@@ -39,10 +39,12 @@
     adw-gtk3
     mpv # needed for anki-rwkv-bin package, and probably anki-bin becasue i literally copied the source from nixpkgs
 
-    bibata-cursors
+    bibata-cu:rsors
     #TODO - move packages to user packages or declarative format if possible
     zed-editor
     gearlever
+    # experimenting with bazaar for flatpaks maybe
+    bazaar
     vesktop
   ];
 }
