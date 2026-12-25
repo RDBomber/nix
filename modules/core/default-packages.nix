@@ -39,7 +39,7 @@
     adw-gtk3
     mpv # needed for anki-rwkv-bin package, and probably anki-bin becasue i literally copied the source from nixpkgs
 
-    bibata-cu:rsors
+    bibata-cursors
     #TODO - move packages to user packages or declarative format if possible
     zed-editor
     gearlever
