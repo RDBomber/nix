@@ -7,13 +7,24 @@
   programs.nvf = {
     enable = true;
     settings = {
-      vim.viAlias = false;
-      vim.vimAlias = true;
-      vim.options.tabstop = 4; 
 
-      vim.lsp = {
-        enable = true;
+      vim = {
+        viAlias = true;
+        vimAlias = true;
+        options.tabstop = 2;
+
+        lsp.servers.marksman.enable = true;
+
+        languages = {
+          bash.enable = true;
+          nix.enable = true;
+        };
+
+        luaConfigPost = "vim.cmd('set notermguicolors')"; # just to use terminal colors, prob not the right way but it's whatever
+
+
       };
+
 
 
     };

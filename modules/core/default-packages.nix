@@ -16,7 +16,7 @@
 
     zip
     unzip
-    ffmpeg-full
+    #ffmpeg-full
     p7zip
 
     mangohud
@@ -46,5 +46,6 @@
     # experimenting with bazaar for flatpaks maybe
     bazaar
     vesktop
+    localsend
   ];
 }
