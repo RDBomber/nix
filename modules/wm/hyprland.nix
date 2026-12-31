@@ -16,4 +16,8 @@
 
   # XDG autostart for WMs that don't support it.
   services.xserver.desktopManager.runXdgAutostartIfNone = true;
+  xdg.autostart = {
+    enable = true;
+    install = true;
+  };
 }
