@@ -13,6 +13,7 @@
     ./hardware/audio.nix
     ./hardware/ime.nix
     ./hardware/openlinkhub.nix
+    ./hardware/streamdeck.nix
     ./hardware/vr.nix
 
     ./programs/default.nix
