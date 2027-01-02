@@ -11,6 +11,8 @@
       prismlauncher
       github-cli
       btop
+      davinci-resolve
+      kdePackages.kdenlive
     ];
   };
 
